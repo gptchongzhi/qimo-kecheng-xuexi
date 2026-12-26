@@ -1,0 +1,4 @@
+interface:
+  display_name: "期末课程学习"
+  short_description: "从本地讲义和作业逐讲带学，生成交互演示、批改习题并记录复习进度"
+  default_prompt: "请用 $qimo-kecheng-xuexi 教我当前文件夹里的课程，有进度就继续。每次讲一个知识点，出题后等我回答。"
